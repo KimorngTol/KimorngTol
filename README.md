@@ -9,7 +9,7 @@ I am Tol Kimorng, a freshman at the Cambodia Academy of Digital Technology (CADT
 - How AI works
  ## Tools I used
  - Zotero: saved and cited sources
- - Gemini: explained, draft, brainstorm
+ - Gemini: explain, draft, brainstorm
  - Canva: slides, posters, and infographics
  - Google Scholar: free academic search engine
 ## Contact
