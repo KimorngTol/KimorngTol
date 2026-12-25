@@ -11,6 +11,6 @@ I am Tol Kimorng, a freshman at the Cambodia Academy of Digital Technology (CADT
  - Zotero: saved and cited sources
  - Gemini: explained, draft, brainstorm
  - Canva: slides, posters, and infographics
- - Google Scholar: located peer-reviewed studies and background literature
+ - Google Scholar: free academic search engine
 ## Contact
 [LinkedIn Profile] (https://linkedin.com/in/tol-kimorng-1b76a6347)
