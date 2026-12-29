@@ -14,3 +14,5 @@ I am Tol Kimorng, a freshman at the Cambodia Academy of Digital Technology (CADT
  - Google Scholar: free academic search engine
 ## Contact
 [LinkedIn Profile] (https://linkedin.com/in/tol-kimorng-1b76a6347)
+## Interests: 
+- Reading
